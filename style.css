@@ -1,0 +1,92 @@
+/* Global definitions */
+:root {
+    --text: #252525;
+    --muted: #666666;
+    --link: #245b8f;
+    --border: #dddddd;
+    --background: #ffffff;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+/* Classes */
+.subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.container {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 55px 30px 35px;
+}
+
+/* Normal tags */
+h1 {
+    margin: 0 0 5px;
+    font-size: 2.25rem;
+    font-weight: normal;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    margin: 0 0 12px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid var(--border);
+    font-size: 1.35rem;
+    font-weight: normal;
+}
+
+p {
+    margin: 0 0 14px;
+}
+
+ul {
+    margin-top: 5px;
+    padding-left: 23px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Links */
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Header and footer */
+header {
+    margin-bottom: 40px
+}
+
+footer {
+    margin-top: 55px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.8rem;
+}
+
